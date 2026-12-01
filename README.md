@@ -4,3 +4,4 @@
 - feature/*: พัฒนาความสามารถใหม่
 - bugfix/*: แก้ข้อผิดพลาด
 - รวมเข้า main หลังตรวจสอบแล้ว
+- Fixed typo in index.html
